@@ -1,0 +1,6 @@
+{
+  "name": "학급 전자 독서기록장",
+  "description": "초·중·고등학교 학급을 위한 전자 독서기록장, 교사 대시보드 및 이달의 독서왕 서비스",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
